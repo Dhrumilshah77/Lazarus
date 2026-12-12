@@ -186,3 +186,4 @@ Launch the demo businesses from the console (**Launch 10 industries**, **Launch 
 - **During the hackathon (Nov 7):** the real-world demos, Studio, the digital market, SubQ integration and the console.
 
 This repository never contains the relic's source, its behavior table or the held-out set; they are sealed by hash on chain (`SEAL.json`) and stored only in encrypted form.
+
